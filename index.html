@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OG Image Maker — 1200×630 share images</title>
+<meta name="description" content="Make Open Graph share images for links on WhatsApp, Facebook, LinkedIn and X. Pick a template, type your title in English, Arabic or Malayalam, add your logo and download a PNG.">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><h1>OG Image Maker</h1><p>Share images for your links, made in the browser</p></header>
+<main>
+<section class="card">
+  <canvas id="c" width="1200" height="630" role="img" aria-label="Share image preview"></canvas>
+  <div class="row"><button class="primary" id="png" type="button">Download PNG</button><button id="jpg" type="button">Download JPG</button><span class="note" id="info"></span></div>
+</section>
+<section class="card">
+  <div class="row tpl" id="tpl" role="group" aria-label="Template"></div>
+  <label class="field">Title<textarea id="title">Car service &amp; AC repair in Sohar</textarea></label>
+  <label class="field">Subtitle<input id="subtitle" value="Book on WhatsApp · Saturday to Thursday"></label>
+  <div class="row">
+    <label class="field">Brand<input id="brand" value="Sample Garage"></label>
+    <label class="field">Website<input id="url" value="example.com"></label>
+    <label class="field">Background<input id="bg" type="color" value="#0b1f33"></label>
+    <label class="field">Accent<input id="accent" type="color" value="#1e9fe6"></label>
+    <label class="field">Logo (PNG/SVG/JPG)<input id="logo" type="file" accept="image/*"></label>
+    <button id="noLogo" type="button">Remove logo</button>
+  </div>
+  <p class="note">Tip: after you upload the image to your site, add its full URL to your page as <code>og:image</code>. Text in Arabic is laid out right to left automatically.</p>
+</section>
+</main>
+<footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/og-image-maker">Source on GitHub</a> · MIT</footer>
+<script src="og.js"></script><script src="app.js"></script>
+</body></html>

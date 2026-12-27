@@ -21,6 +21,7 @@
 </section>
 <section class="card">
   <div class="row tpl" id="tpl" role="group" aria-label="Template"></div>
+  <div class="row"><label class="field">Size<select id="size"></select></label><label class="field">Tag (optional)<input id="tag" placeholder="New, Offer, Eid…" maxlength="20"></label></div>
   <label class="field">Title<textarea id="title">Car service &amp; AC repair in Sohar</textarea></label>
   <label class="field">Subtitle<input id="subtitle" value="Book on WhatsApp · Saturday to Thursday"></label>
   <div class="row">
@@ -31,7 +32,19 @@
     <label class="field">Logo (PNG/SVG/JPG)<input id="logo" type="file" accept="image/*"></label>
     <button id="noLogo" type="button">Remove logo</button>
   </div>
+  <div class="row">
+    <label class="field">Background photo (Photo and Quote templates)<input id="photo" type="file" accept="image/*"></label>
+    <label class="field">Darken photo<input id="overlay" type="range" min="0" max="0.9" step="0.05" value="0.55"></label>
+    <button id="noPhoto" type="button">Remove photo</button>
+  </div>
+  <p class="note" id="contrastMsg" aria-live="polite"></p>
   <p class="note">Tip: after you upload the image to your site, add its full URL to your page as <code>og:image</code>. Text in Arabic is laid out right to left automatically.</p>
+</section>
+<section class="card">
+  <h2>Many images at once</h2>
+  <p class="note">One title per line. Each one is drawn with the settings above and downloaded as its own PNG.</p>
+  <label class="field">Titles<textarea id="batch" placeholder="AC repair in Sohar&#10;Free car check this week&#10;صيانة السيارات في صحار"></textarea></label>
+  <div class="row"><button class="primary" id="batchGo" type="button">Download all</button><span class="note" id="batchMsg"></span></div>
 </section>
 </main>
 <footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/og-image-maker">Source on GitHub</a> · MIT · <a href="https://github.com/itsmefaijas">More projects</a></footer>

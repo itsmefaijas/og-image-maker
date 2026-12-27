@@ -96,3 +96,9 @@ footer a{color:var(--blue);font-weight:600}
 canvas{width:100%;max-width:900px;height:auto;border-radius:.6rem;box-shadow:0 2px 12px rgba(0,0,0,.2);display:block}
 textarea{width:100%;min-height:4rem}
 .tpl button[aria-pressed=true]{background:#1E9FE6;color:#fff}
+
+/* v3 features */
+#c { max-height: 70vh; width: auto; max-width: 100%; }
+#batch { min-height: 6rem; }
+#contrastMsg:empty { display: none; }
+#contrastMsg { color: var(--err); }
